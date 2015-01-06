@@ -1,1 +1,5 @@
+###01 -- I Love My Gramma(r)
 Ruby is new to me, however, I feel like to I understand quite a bit after reading "Learn to Program" coupled with my knowledge of PHP. Numbers, strings and arrays are all familiar to me. The use of methods is also a concept I understand quite well. I have a basic understanding of git and I am pretty familiar with about 80% of the git commands, but I still find myself getting a little confused about the steps in the process and needing to reference cheatsheets for clarity. 
+
+###02 -- High Functioning
+I now know how to tackle the tasks within the assignment after running into issues with the first assignment.  Also learned a few things about Git that I thought I already understood ie Remote Branches and the detached HEAD.
