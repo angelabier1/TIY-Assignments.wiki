@@ -20,7 +20,8 @@ Would liked to have spent more time discussing Hashes.
 
 I was already familiar with Github and using the Command Line, however the prework taught me some commands I was unfamiliar with and helped simplify Github for me.
 
-**END OF DAY**
+**END OF DAY**  
+
 Write down your thoughts on the assignment. 
 
 **1. Were the expectations clear?**   
@@ -29,16 +30,19 @@ Had some issues navigating through assignment instructions. Started working on t
 **2. What parts really connected with you?**
 I’ve never worked with Markdown Language before and after creating the data_types.md file, I can comfortably write without having to constantly reference a cheat sheet.  Also, I feel much more comfortable with both git and the command line.
 
-**3. Could any topics have been presented better? **
+**3. Could any topics have been presented better?**
 I think it would have been helpful to review Git a bit further during lecture.
 
-**4. Was any of the assignment a review for you? **
+**4. Was any of the assignment a review for you?**
 Creating the data_types.md file was a review of both the prework reading assignment as well the class lecture. 
 
 **5. Did the lecture feel connected to the assignment?**
  Everything felt connected with the exception of the tasks related to Git.
 How long did you spend on the whole thing? About 2 cumulative hours.
 How long did you estimate before you started? About 1 hour.
+
+
+***
 
 
 ###02 - - High Functioning
