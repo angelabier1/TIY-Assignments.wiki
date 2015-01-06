@@ -1,3 +1,4 @@
+###01 - -I Love My Gramma(r)
 Write down your thoughts on the prework. 
 
 **1. Were the expectations clear?**  
@@ -15,3 +16,6 @@ Would liked to have spent more time discussing Hashes.
 **4. Was any of the assignment a review for you?**  
 
 I was already familiar with Github and using the Command Line, however the prework taught me some commands I was unfamiliar with and helped simplify Github for me.
+
+###02 - - High Functioning
+Assignment seems to be in line with lecture. I have reviewed the code assignment, but have yet to start working on it. The coding assignment seems relatively simple, however I have a feeling it will not be so easy once I actually start working on it. 
