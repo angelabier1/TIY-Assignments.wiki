@@ -1,4 +1,7 @@
 ###01 - -I Love My Gramma(r)
+
+**END OF LAB**
+
 Write down your thoughts on the prework. 
 
 **1. Were the expectations clear?**  
@@ -17,5 +20,32 @@ Would liked to have spent more time discussing Hashes.
 
 I was already familiar with Github and using the Command Line, however the prework taught me some commands I was unfamiliar with and helped simplify Github for me.
 
+**END OF DAY**
+Write down your thoughts on the assignment. 
+
+**1. Were the expectations clear?**   
+Had some issues navigating through assignment instructions. Started working on the first task and soon realized that I should have reviewed tasks first, then prioritized the order in which the tasks should have been completed. I think having both Deliverables as well as Tasks slowed me down a little because tried to complete the tasks before I realized there were details in the Deliverables. I had to redo a couple tasks in order to satisfy the required Deliverables.  
+
+**2. What parts really connected with you?**
+I’ve never worked with Markdown Language before and after creating the data_types.md file, I can comfortably write without having to constantly reference a cheat sheet.  Also, I feel much more comfortable with both git and the command line.
+
+**3. Could any topics have been presented better? **
+I think it would have been helpful to review Git a bit further during lecture.
+
+**4. Was any of the assignment a review for you? **
+Creating the data_types.md file was a review of both the prework reading assignment as well the class lecture. 
+
+**5. Did the lecture feel connected to the assignment?**
+ Everything felt connected with the exception of the tasks related to Git.
+How long did you spend on the whole thing? About 2 cumulative hours.
+How long did you estimate before you started? About 1 hour.
+
+
 ###02 - - High Functioning
+
+**END OF LAB**
+
 Assignment seems to be in line with lecture. I have reviewed the code assignment, but have yet to start working on it. The coding assignment seems relatively simple, however I have a feeling it will not be so easy once I actually start working on it. 
+
+**END OF DAY**
+
