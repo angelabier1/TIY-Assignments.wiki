@@ -47,12 +47,12 @@ How long did you estimate before you started? About 1 hour.
 
 ###02 - - High Functioning
 
-**END OF LAB**
 
 Assignment seems to be in line with lecture. I have reviewed the code assignment, but have yet to start working on it. The coding assignment seems relatively simple, however I have a feeling it will not be so easy once I actually start working on it. 
 
-**END OF DAY**
+###03 - - --Method-to-the-Madness
 
+Assignment is definitely in line with lecture. Taking longer than I thought to work through the problem and translate it in code. I know that the numbers to words assignment is similar to the to_roman.rb code, but I think I confused myself by researching way too much on how I should approach the task. Really enjoy working through problems and translating it into Ruby, but I'm just not at the level where I can do it with any sort of speed. I find myself trying to work through the steps in English and at the same time, I remember methods or some concepts from class and it completely throws my concentration off. Favorite assignment thus far.
 
 ***
 
