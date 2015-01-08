@@ -4,3 +4,5 @@ Can't think of one thing in particular that I don't get, however there are some 
 ###02 -- High Functioning
 Nothing in particular. I need to work with Git a little more to build up my comfort level, but there isn’t anything we have covered so far that I don’t understand.
 
+###03 - - --Method-to-the-Madness
+I am still having issues remembering the syntax and if there is going to be a return value that I can use or nil. Just a lot of little things I am forgetting that are really slowing me down.
