@@ -3,3 +3,6 @@ Ruby is new to me, however, I feel like to I understand quite a bit after readin
 
 ###02 -- High Functioning
 I now know how to tackle the tasks within the assignment after running into issues with the first assignment.  Also learned a few things about Git that I thought I already understood ie Remote Branches and the detached HEAD.
+
+###03 - - --Method-to-the-Madness
+Nothing major, but I just now realized how puts works:/
