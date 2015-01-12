@@ -12,6 +12,7 @@ The biggest issue I'm having is the syntax and deciding which methods to use. I 
 
 ###05 -- This Is Only A Test 
 **END OF LAB**
+I don't know where to begin attacking assignments while in class. I find that in order to really be productive, I have to really take my time with each task and review past lessons in order to refresh my memory. 
 
 **END OF DAY**
 
