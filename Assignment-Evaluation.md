@@ -52,7 +52,12 @@ Assignment seems to be in line with lecture. I have reviewed the code assignment
 
 ###03 - - --Method-to-the-Madness
 
-Assignment is definitely in line with lecture. Taking longer than I thought to work through the problem and translate it in code. I know that the numbers to words assignment is similar to the to_roman.rb code, but I think I confused myself by researching way too much on how I should approach the task. Really enjoy working through problems and translating it into Ruby, but I'm just not at the level where I can do it with any sort of speed. I find myself trying to work through the steps in English and at the same time, I remember methods or some concepts from class and it completely throws my concentration off. Favorite assignment thus far.
+Assignment is definitely in line with lecture. Taking longer than I thought to work through the problem and translate it in code. I know that the numbers to words assignment is similar to the toroman.rb code, but I think I confused myself by researching way too much on how I should approach the task. Really enjoy working through problems and translating it into Ruby, but I'm just not at the level where I can do it with any sort of speed. I find myself trying to work through the steps in English and at the same time, I remember methods or some concepts from class and it completely throws my concentration off. Favorite assignment thus far.
+
+***
+
+###04 - - --Blackjack
+Assignment helped with the general outline needed to get started writing the actual code. Translating from English into code was a bit harder than anticipated. It took a little time to wrap my head around the testing aspect of the assignment, but once I did, it was very helpful. I think being able to test and attempt to correct errors on my own helped me retain a bit more than in previous assignments. 
 
 ***
 
