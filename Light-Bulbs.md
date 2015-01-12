@@ -6,3 +6,6 @@ I now know how to tackle the tasks within the assignment after running into issu
 
 ###03 - - --Method-to-the-Madness
 Nothing major, but I just now realized how puts works:/
+
+###04 - - Blackjack
+Once I stepped back and took a break from researching the different methods that I wanted to use, I was able to really understand the testing aspect of the assignment. Also, I must not forget PULL REQUESTS!!
