@@ -6,3 +6,6 @@ Nothing in particular. I need to work with Git a little more to build up my comf
 
 ###03 - - --Method-to-the-Madness
 I am still having issues remembering the syntax and if there is going to be a return value that I can use or nil. Just a lot of little things I am forgetting that are really slowing me down.
+
+###04 - - Blackjack
+The biggest issue I'm having is the syntax and deciding which methods to use. I am also getting so caught up with the code that I tend to forget steps here and there with Git. I added and committed, but forgot the pull request. 
