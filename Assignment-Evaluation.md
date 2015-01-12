@@ -63,6 +63,7 @@ Assignment helped with the general outline needed to get started writing the act
 
 ###05 -- This Is Only A Test 
 **END OF LAB**
+A little slow coming up with a plan of attack. Guidance regarding recommended methods for Wolf and Wolfpack was much needed and provided a bit of clarity. Still feel as though I need a little more review regarding class creation. Knowing when to initialize with or without parameters is a little confusing. Not being completely familiar with available built-in methods is also challenging.
 
 **END OF DAY**
 
