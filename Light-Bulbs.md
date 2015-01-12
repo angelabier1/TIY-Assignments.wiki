@@ -12,7 +12,7 @@ Once I stepped back and took a break from researching the different methods that
 
 ###05 -- This Is Only A Test 
 **END OF LAB**
-
+Much better understanding of how tests work. 
 **END OF DAY**
 
 ***
