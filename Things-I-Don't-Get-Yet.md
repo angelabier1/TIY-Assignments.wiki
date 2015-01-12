@@ -9,3 +9,10 @@ I am still having issues remembering the syntax and if there is going to be a re
 
 ###04 - - Blackjack
 The biggest issue I'm having is the syntax and deciding which methods to use. I am also getting so caught up with the code that I tend to forget steps here and there with Git. I added and committed, but forgot the pull request. 
+
+###05 -- This Is Only A Test 
+**END OF LAB**
+
+**END OF DAY**
+
+***
