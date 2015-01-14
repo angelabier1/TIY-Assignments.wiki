@@ -16,4 +16,8 @@ I don't know where to begin attacking assignments while in class. I find that in
 
 **END OF DAY**
 
+###7 -- Methodtation
+**END OF LAB**
+Apparently...Git. Understand the workflow and thought I understood branching and what should be in the branches, but realized today that I don't. I could use a little more help with hashes. If we could review hashes the same way we reviewed Arrays today, I would be set!
+
 ***
