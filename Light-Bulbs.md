@@ -21,3 +21,9 @@ Much better understanding of how tests work.
 **END OF LAB**
 I have a solid understanding of about 98% of the Array methods after today's lecture. Also, I now know that hash = Hash.new([]) creates a new empty hash and that [] is the default value for any unrecognized key. 
 ***
+
+###08 - -Pokerb
+
+**END OF LAB**
+
+I feel much more confident with my ability to solve problems logically and I'm hoping my ability to translate those solutions into code catches up. 
