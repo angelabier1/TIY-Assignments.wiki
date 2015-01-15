@@ -74,3 +74,9 @@ A little slow coming up with a plan of attack. Guidance regarding recommended me
 
 Git and I are not getting along today. Need to spend additional time cleaning up repositories and locating files that seem to have disappeared. Lecture was super informative today. I had a lot of questions regarding arrays that were answered. Hopefully I will be able to apply what I learned today to the assignments which is something I have a hard time doing. Information is in my head when I leave class, but as soon as I am confronted with a task to complete on my own, it's hard to recreate the steps taken during class that are needed to solve the specific coding challenges. I think not having new assignments yesterday gave me a chance to process what we've learned so far and made it much easier to keep up with today's lecture. Looking forward to getting the assignments completed once I conquer Git.
 ***
+
+###08 - -Pokerb
+
+**END OF LAB**
+
+A little nervous about Three Card Poker. Spent most of lab just writing out steps based on Three Card Poker Assignment Description. I feel much more confident about my ability to complete this assignment after today's lecture. I am going to try and finish all of my open assignments this weekend. 
