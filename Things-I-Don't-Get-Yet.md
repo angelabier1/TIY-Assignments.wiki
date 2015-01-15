@@ -21,3 +21,8 @@ I don't know where to begin attacking assignments while in class. I find that in
 Apparently...Git. Understand the workflow and thought I understood branching and what should be in the branches, but realized today that I don't. I could use a little more help with hashes. If we could review hashes the same way we reviewed Arrays today, I would be set!
 
 ***
+
+###08 - -Pokerb
+
+**END OF LAB**
+I would like to work with more of Ruby's built-in methods as well as Includes/Modules.
