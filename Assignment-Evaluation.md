@@ -80,3 +80,6 @@ Git and I are not getting along today. Need to spend additional time cleaning up
 **END OF LAB**
 
 A little nervous about Three Card Poker. Spent most of lab just writing out steps based on Three Card Poker Assignment Description. I feel much more confident about my ability to complete this assignment after today's lecture. I am going to try and finish all of my open assignments this weekend. 
+
+**END OF DAY**
+Assignment went a lot smoother than anticipated. Really helped to map everything out before hopping onto code editor. Had difficulty with bets and winning hand evaluation test working. 
