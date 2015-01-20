@@ -26,3 +26,6 @@ Apparently...Git. Understand the workflow and thought I understood branching and
 
 **END OF LAB**
 I would like to work with more of Ruby's built-in methods as well as Includes/Modules.
+
+**END OF DAY**
+I need to work with tests some more. I have a hard time coming up with meaningful tests. Also, need to review return values further. Tests returned nil when I expected a value quite often.
