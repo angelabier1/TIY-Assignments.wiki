@@ -27,3 +27,6 @@ I have a solid understanding of about 98% of the Array methods after today's lec
 **END OF LAB**
 
 I feel much more confident with my ability to solve problems logically and I'm hoping my ability to translate those solutions into code catches up. 
+
+**END OF DAY**
+I need to work through problems in English outside of the code editor first. Once I do that, it is much easier for me to see how to translate written solutions into code. Code editor has a mind erasing effect on me unless I go in prepared.
